@@ -3145,8 +3145,9 @@ function calcs.buildDefenceEstimations(env, actor)
 
 	--aegis
 	output.AnyAegis = false
-	output["sharedAegis"] = modDB:Max(nil, "AegisValue") or 0
-	output["sharedElementalAegis"] = modDB:Max(nil, "ElementalAegisValue") or 0
+	local aegisCap = modDB:Max(nil, "AegisValueCap") or m_huge
+	output["sharedAegis"] = m_min(modDB:Max(nil, "AegisValue") or 0, aegisCap)
+	output["sharedElementalAegis"] = m_min(modDB:Max(nil, "ElementalAegisValue") or 0, aegisCap)
 	if output["sharedAegis"] > 0 then
 		output.AnyAegis = true
 	end

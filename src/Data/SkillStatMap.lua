@@ -262,6 +262,9 @@ return function(mod, flag, skill)
 ["trigger_meta_gem_damage_+%_final"] = {
 	mod("Damage", "MORE", nil),
 },
+["aegis_unique_shield_max_value_unscalable_cap"] = {
+	mod("AegisValueCap", "MAX", nil, 0, 0, { type = "GlobalEffect", effectType = "Buff" }),
+},
 ["cast_on_dodge_dodge_roll_distance_granted_+"] = {
 	mod("DodgeRollDistance", "BASE", nil, 0, 0, { type = "GlobalEffect", effectType = "Buff" }),
 	div = 10,
