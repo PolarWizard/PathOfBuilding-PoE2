@@ -7795,8 +7795,8 @@ c["Attacks have added Physical damage equal to 5% of maximum Life"]={{[1]={[1]={
 c["Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage"]={nil,"Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage "}
 c["Attacks that Fire Projectiles Consume up to 1 additional Steel Shard"]={nil,"Attacks that Fire Projectiles Consume up to 1 additional Steel Shard "}
 c["Attacks that consume Blood-Soaked deal 3 to 6 Added Physical"]={nil,"Attacks that consume Blood-Soaked deal 3 to 6 Added Physical "}
-c["Attacks that consume Blood-Soaked deal 3 to 6 Added Physical  Damage per 10 Blood Loss on you"]={nil,"Attacks that consume Blood-Soaked deal 3 to 6 Added Physical  Damage per 10 Blood Loss on you "}
-c["Attacks that consume Blood-Soaked deal 3 to 6 Added Physical Damage per 10 Blood Loss on you"]={{[1]={flags=0,keywordFlags=0,name="PhysicalMin",type="BASE",value=3},[2]={flags=0,keywordFlags=0,name="PhysicalMax",type="BASE",value=6}},"Attacks that consume Blood-Soaked deal  per 10 Blood Loss on you "}
+c["Attacks that consume Blood-Soaked deal 3 to 6 Added Physical  Damage per 10 Blood Loss on you"]={{[1]={[1]={skillType=294,type="SkillType"},[2]={type="Condition",var="BloodSoaked"},[3]={div=10,type="Multiplier",var="BloodLoss"},flags=1,keywordFlags=0,name="PhysicalMin",type="BASE",value=3},[2]={[1]={skillType=294,type="SkillType"},[2]={type="Condition",var="BloodSoaked"},[3]={div=10,type="Multiplier",var="BloodLoss"},flags=1,keywordFlags=0,name="PhysicalMax",type="BASE",value=6}},nil}
+c["Attacks that consume Blood-Soaked deal 3 to 6 Added Physical Damage per 10 Blood Loss on you"]={{[1]={[1]={skillType=294,type="SkillType"},[2]={type="Condition",var="BloodSoaked"},[3]={div=10,type="Multiplier",var="BloodLoss"},flags=1,keywordFlags=0,name="PhysicalMin",type="BASE",value=3},[2]={[1]={skillType=294,type="SkillType"},[2]={type="Condition",var="BloodSoaked"},[3]={div=10,type="Multiplier",var="BloodLoss"},flags=1,keywordFlags=0,name="PhysicalMax",type="BASE",value=6}},nil}
 c["Attacks used by Ballistas have 10% increased Attack Speed"]={{[1]={[1]={type="Condition",var="BallistaSkill"},flags=1,keywordFlags=16384,name="Speed",type="INC",value=10}},nil}
 c["Attacks used by Ballistas have 4% increased Attack Speed"]={{[1]={[1]={type="Condition",var="BallistaSkill"},flags=1,keywordFlags=16384,name="Speed",type="INC",value=4}},nil}
 c["Attacks used by Totems have 2% increased Attack Speed"]={{[1]={flags=1,keywordFlags=16384,name="Speed",type="INC",value=2}},nil}
@@ -8405,8 +8405,6 @@ c["Damage over Time bypasses your Energy Shield"]={nil,"Damage over Time bypasse
 c["Damage over Time bypasses your Energy Shield While not on Full Life, Sacrifice 1% of maximum Mana per Second to Recover that much Life"]={nil,"Damage over Time bypasses your Energy Shield While not on Full Life, Sacrifice 1% of maximum Mana per Second to Recover that much Life "}
 c["Damage over Time bypasses your Energy Shield While not on Full Life, Sacrifice 10% of maximum Mana per Second to Recover that much Life"]={nil,"Damage over Time bypasses your Energy Shield While not on Full Life, Sacrifice 10% of maximum Mana per Second to Recover that much Life "}
 c["Damage over Time cannot bypass your Energy Shield"]={nil,"Damage over Time cannot bypass your Energy Shield "}
-c["Damage per 10 Blood Loss on you"]={nil,"Damage per 10 Blood Loss on you "}
-c["Damage per 10 Blood Loss on you Take Physical Damage equal to 8% of your maximum Life when you use an Attack"]={nil,"Damage per 10 Blood Loss on you Take Physical Damage equal to 8% of your maximum Life when you use an Attack "}
 c["Damage taken Recouped as Life is also Recouped as Energy Shield"]={{[1]={flags=0,keywordFlags=0,name="AddLifeRecoupToEnergyShieldRecoup",type="FLAG",value=true}},nil}
 c["Damage with Critical Hits against Pinned targets is Lucky"]={nil,"Damage with Critical Hits against Pinned targets is Lucky "}
 c["Damage with Hits is Lucky against Heavy Stunned Enemies"]={{[1]={[1]={actor="enemy",type="ActorCondition",var="HeavyStunned"},flags=0,keywordFlags=0,name="LuckyHitsChance",type="BASE",value=100}},nil}
@@ -10003,9 +10001,9 @@ c["Heist Chests have 25% chance to contain nothing"]={nil,"Heist Chests have 25%
 c["Heist Chests have a 100% chance to Duplicate their contents"]={nil,"Heist Chests have a 100% chance to Duplicate their contents "}
 c["Herald Skills deal 100% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=100}},nil}
 c["Herald Skills deal 20% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=20}},nil}
-end)();(function()
 c["Herald Skills deal 30% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=30}},nil}
 c["Herald Skills deal 65% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=65}},nil}
+end)();(function()
 c["Herald Skills deal 75% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=75}},nil}
 c["Herald Skills have 25% increased Area of Effect"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="AreaOfEffect",type="INC",value=25}},nil}
 c["Herald of Agony has 35% increased Mana Reservation Efficiency"]={nil,"Herald of Agony has 35% increased Mana Reservation Efficiency "}
@@ -12189,8 +12187,7 @@ c["You and your Keeper of the Flame Melee Hits grant the other Flame Training"]=
 c["You and your Keeper of the Flame Melee Hits grant the other Flame Training Grants Skill: Dreamer's Path"]={nil,"You and your Keeper of the Flame Melee Hits grant the other Flame Training Grants Skill: Dreamer's Path "}
 c["You and your Totems Regenerate 0.5% of maximum Life per second for each Summoned Totem"]={nil,"You and your Totems Regenerate 0.5% of maximum Life per second for each Summoned Totem "}
 c["You are Blind"]={{[1]={[1]={neg=true,type="Condition",var="CannotBeBlinded"},flags=0,keywordFlags=0,name="Condition:Blinded",type="FLAG",value=true}},nil}
-c["You are Blood-Soaked"]={nil,"Blood-Soaked "}
-c["You are Blood-Soaked Attacks that consume Blood-Soaked deal 3 to 6 Added Physical"]={nil,"Blood-Soaked Attacks that consume Blood-Soaked deal 3 to 6 Added Physical "}
+c["You are Blood-Soaked"]={{[1]={flags=0,keywordFlags=0,name="Condition:BloodSoaked",type="FLAG",value=true}},nil}
 c["You are Cursed with Despair"]={{[1]={flags=0,keywordFlags=0,name="ExtraCurse",type="LIST",value={applyToPlayer=true,skillId="DespairPlayer"}}},nil}
 c["You are Immune to Bleeding"]={{[1]={flags=0,keywordFlags=0,name="BleedImmune",type="FLAG",value=true}},nil}
 c["You are Sand-Ingrained"]={nil,"Sand-Ingrained "}

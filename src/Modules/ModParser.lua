@@ -3541,6 +3541,11 @@ local specialModList = {
 		mod("PhysicalMin", "BASE", 1, { type = "PercentStat", stat = "LifeCost", percent = num, floor = true }, { type = "StatThreshold", stat = "LifeUnreserved", thresholdStat = "LifeCost" }),
 		mod("PhysicalMax", "BASE", 1, { type = "PercentStat", stat = "LifeCost", percent = num, floor = true }, { type = "StatThreshold", stat = "LifeUnreserved", thresholdStat = "LifeCost" }),
 	} end,
+	["you are blood%-soaked"] = { flag("Condition:BloodSoaked") },
+	["attacks that consume blood%-soaked deal (%d+) to (%d+) added physical%s+damage per (%d+) blood loss on you"] = function(_, min, max, div) return {
+		mod("PhysicalMin", "BASE", tonumber(min), nil, ModFlag.Attack, { type = "SkillType", skillType = SkillType.ConsumesCoating }, { type = "Condition", var = "BloodSoaked" }, { type = "Multiplier", var = "BloodLoss", div = tonumber(div) }),
+		mod("PhysicalMax", "BASE", tonumber(max), nil, ModFlag.Attack, { type = "SkillType", skillType = SkillType.ConsumesCoating }, { type = "Condition", var = "BloodSoaked" }, { type = "Multiplier", var = "BloodLoss", div = tonumber(div) }),
+	} end,
 	["attacks gain added physical damage equal to (%d+)%% of their life cost"] = function(num) return {
 		mod("PhysicalMin", "BASE", 1, nil, ModFlag.Attack, { type = "PercentStat", stat = "LifeCost", percent = num, floor = true }),
 		mod("PhysicalMax", "BASE", 1, nil, ModFlag.Attack, { type = "PercentStat", stat = "LifeCost", percent = num, floor = true }),
